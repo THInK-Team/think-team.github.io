@@ -768,6 +768,18 @@
 - category: journal
   year: 2026
   sort_date: '2026-01-01'
+  title: 'SHIFT: Dynamic Compute Relocation Framework for Communication-Aware Chiplet-Based Systems'
+  authors: 'A. Delavari, L. Popryho, S. Swaroopa, N. Sehatbakhsh, I. Partin-Vaisband, and B. Vaisband'
+  venue: IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems
+  details: pp. 1-1
+  doi: 'https://doi.org/10.1109/TCAD.2026.3759138'
+  pdf: null
+  code: null
+  link: null
+  note: null
+- category: journal
+  year: 2026
+  sort_date: '2026-01-01'
   title: Hardware-Aware Offline Training of CTT-Based Neuromorphic Hardware
   authors: 'R. Mohammadrezaee, A. Saeed Monir, O. T. Gumus, N. Shams, and B. Vaisband'
   venue: IEEE Transactions on Very Large Scale Integration (VLSI) Systems (TVLSI)

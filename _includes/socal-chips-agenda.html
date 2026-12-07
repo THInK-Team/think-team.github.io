@@ -6,16 +6,9 @@
 {%- for item in site.data["socal-chips-agenda"] %}
   {%- assign start_stamp = agenda_day | append: " " | append: item.start -%}
   {%- assign end_stamp = agenda_day | append: " " | append: item.end -%}
-  {%- assign start_period = start_stamp | date: "%p" -%}
-  {%- assign end_period = end_stamp | date: "%p" -%}
-  {%- if start_period == end_period -%}
-    {%- assign start_label = start_stamp | date: "%-I:%M" -%}
-  {%- else -%}
-    {%- assign start_label = start_stamp | date: "%-I:%M %p" -%}
-  {%- endif -%}
   <li class="socal-agenda-item socal-agenda-item--{{ item.type }}">
     <p class="socal-agenda-time">
-      <time datetime="{{ agenda_day }}T{{ item.start }}">{{ start_label }}</time>&nbsp;–&nbsp;<time datetime="{{ agenda_day }}T{{ item.end }}">{{ end_stamp | date: "%-I:%M %p" }}</time>
+      <time datetime="{{ agenda_day }}T{{ item.start }}">{{ start_stamp | date: "%-I:%M %p" }}</time>&nbsp;–&nbsp;<time datetime="{{ agenda_day }}T{{ item.end }}">{{ end_stamp | date: "%-I:%M %p" }}</time>
     </p>
     <div class="socal-agenda-session">
       {%- if item.title and item.title != "" %}

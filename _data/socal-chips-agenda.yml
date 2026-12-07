@@ -42,49 +42,43 @@
       org: UCLA
 
 - start: "10:15"
-  end: "10:30"
-  type: report
-  title: SoCal CHIPS Report
-  speakers: []
-
-- start: "10:30"
-  end: "11:00"
+  end: "10:45"
   type: talk
   title:
   speakers:
     - name: Carlos Diaz
       org: TSMC
 
-- start: "11:00"
-  end: "11:30"
+- start: "10:45"
+  end: "11:15"
   type: talk
   title:
   speakers:
     - name: Naehyuck Chang
       org: Samsung
 
-- start: "11:30"
-  end: "12:00"
+- start: "11:15"
+  end: "11:45"
   type: talk
   title:
   speakers:
     - name: Steven Bentley
       org: GlobalFoundries
 
-- start: "12:00"
-  end: "12:30"
+- start: "11:45"
+  end: "12:15"
   type: talk
   title:
   speakers:
     - name: Ravi Mahajan
       org: Unconventional AI
 
-- start: "12:30"
-  end: "14:00"
+- start: "12:15"
+  end: "13:45"
   type: break
   title: Lunch
 
-- start: "14:00"
+- start: "13:45"
   end: "15:00"
   type: panel
   title: Panel Discussion
@@ -95,6 +89,8 @@
       org: Lam Research
     - name: Pramod Khargonekar
       org: UCI
+    - name: Subramanian Iyer (Moderator)
+      org: UCLA
 
 - start: "15:00"
   end: "15:30"

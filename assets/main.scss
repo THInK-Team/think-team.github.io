@@ -1169,3 +1169,132 @@ main#main-content.usa-section:not(.usa-content) {
     grid-template-rows: auto auto auto;
   }
 }
+
+/* ---------- SoCal CHIPS agenda ---------- */
+.socal-agenda {
+  max-width: none;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 3px solid #ffca4e;
+}
+
+.socal-agenda > li.socal-agenda-item {
+  display: grid;
+  grid-template-columns: 17rem minmax(0, 1fr);
+  align-items: center;
+  gap: 2.4rem;
+  max-width: none;
+  margin: 0;
+  padding: 1.4rem 1.6rem;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.socal-event-introduction .socal-agenda-time {
+  margin: 0;
+  color: #19427d;
+  font-size: 1.6rem;
+  font-weight: 700;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.socal-agenda-session {
+  min-width: 0;
+  padding-left: 2rem;
+  border-left: 3px solid #19427d;
+}
+
+.socal-agenda .socal-agenda-title {
+  margin: 0;
+  color: #212121;
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+.socal-agenda .socal-agenda-pending {
+  color: #5b616b;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.socal-agenda-speakers {
+  max-width: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.socal-event-introduction p.socal-agenda-speakers {
+  margin: 0.4rem 0 0;
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+.socal-agenda-speakers li {
+  max-width: none;
+  margin: 0 0 0.1rem;
+  font-size: 1.6rem;
+  line-height: 1.5;
+}
+
+.socal-agenda-speaker {
+  font-weight: 600;
+}
+
+.socal-agenda-org {
+  color: #5b616b;
+  font-style: italic;
+}
+
+.socal-agenda-org::before {
+  content: "·";
+  margin: 0 0.6rem;
+}
+
+/* Openings: gold, like the hero rule */
+.socal-agenda-item--opening .socal-agenda-session {
+  border-left-color: #f9c642;
+}
+
+/* Panel: the light blue of the symposium info band */
+.socal-agenda-item--panel .socal-agenda-session {
+  border-left-color: #29a6ce;
+}
+
+/* Breaks: shaded rows without an accent */
+.socal-agenda > li.socal-agenda-item--break {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  background-color: #f3f6fa;
+}
+
+.socal-agenda-item--break .socal-agenda-session {
+  display: flex;
+  align-items: center;
+  border-left-color: transparent;
+}
+
+.socal-agenda-item--break .socal-agenda-title {
+  color: #19427d;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 700px) {
+  .socal-agenda > li.socal-agenda-item {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.4rem 1.2rem;
+  }
+
+  .socal-agenda-session {
+    padding-left: 1.4rem;
+  }
+
+  .socal-agenda-item--break .socal-agenda-session {
+    padding-left: 0;
+    border-left: 0;
+  }
+}

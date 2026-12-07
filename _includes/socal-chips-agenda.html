@@ -1,0 +1,40 @@
+{%- comment -%}
+  SoCal CHIPS Symposium agenda. The sessions live in _data/socal-chips-agenda.yml.
+{%- endcomment -%}
+{%- assign agenda_day = "2027-01-27" -%}
+<ol class="socal-agenda">
+{%- for item in site.data["socal-chips-agenda"] %}
+  {%- assign start_stamp = agenda_day | append: " " | append: item.start -%}
+  {%- assign end_stamp = agenda_day | append: " " | append: item.end -%}
+  {%- assign start_period = start_stamp | date: "%p" -%}
+  {%- assign end_period = end_stamp | date: "%p" -%}
+  {%- if start_period == end_period -%}
+    {%- assign start_label = start_stamp | date: "%-I:%M" -%}
+  {%- else -%}
+    {%- assign start_label = start_stamp | date: "%-I:%M %p" -%}
+  {%- endif -%}
+  <li class="socal-agenda-item socal-agenda-item--{{ item.type }}">
+    <p class="socal-agenda-time">
+      <time datetime="{{ agenda_day }}T{{ item.start }}">{{ start_label }}</time>&nbsp;–&nbsp;<time datetime="{{ agenda_day }}T{{ item.end }}">{{ end_stamp | date: "%-I:%M %p" }}</time>
+    </p>
+    <div class="socal-agenda-session">
+      {%- if item.title and item.title != "" %}
+      <h3 class="socal-agenda-title">{{ item.title | escape }}</h3>
+      {%- else %}
+      <h3 class="socal-agenda-title socal-agenda-pending">Title to be announced</h3>
+      {%- endif %}
+      {%- if item.type != "break" %}
+        {%- if item.speakers and item.speakers.size > 0 %}
+      <ul class="socal-agenda-speakers">
+          {%- for speaker in item.speakers %}
+        <li><span class="socal-agenda-speaker">{{ speaker.name | escape }}</span>{% if speaker.org %}<span class="socal-agenda-org">{{ speaker.org | escape }}</span>{% endif %}</li>
+          {%- endfor %}
+      </ul>
+        {%- else %}
+      <p class="socal-agenda-speakers socal-agenda-pending">Speaker to be announced</p>
+        {%- endif %}
+      {%- endif %}
+    </div>
+  </li>
+{%- endfor %}
+</ol>

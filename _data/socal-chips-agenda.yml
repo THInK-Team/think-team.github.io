@@ -1,0 +1,131 @@
+# SoCal CHIPS Symposium 2027 agenda (Wednesday, January 27, 2027).
+# Rendered by _includes/socal-chips-agenda.html on the symposium Agenda page.
+#
+# Fields:
+#   start, end  24-hour "HH:MM" times; shown on the page as 8:00 AM etc.
+#   type        break   – registration, meals, receptions (shaded row)
+#               opening – welcome and addresses (gold accent)
+#               talk    – invited talk (navy accent)
+#               panel   – panel discussion (blue accent)
+#               report  – program update (navy accent)
+#   title       Leave empty while a talk title is not yet known: the page
+#               shows "Title to be announced".
+#   speakers    List of { name, org }. Leave empty for "Speaker to be announced".
+
+- start: "08:00"
+  end: "08:45"
+  type: break
+  title: Registration and Breakfast
+
+- start: "08:45"
+  end: "09:00"
+  type: opening
+  title: Welcome
+  speakers: []
+
+- start: "09:00"
+  end: "09:30"
+  type: opening
+  title: Dean's Address
+  speakers:
+    - name: Faryar Jabbari
+
+- start: "09:30"
+  end: "10:15"
+  type: talk
+  title:
+  speakers:
+    - name: Subramanian Iyer
+      org: UCLA
+
+- start: "10:15"
+  end: "10:30"
+  type: report
+  title: SoCal CHIPS Report
+  speakers: []
+
+- start: "10:30"
+  end: "11:00"
+  type: talk
+  title:
+  speakers:
+    - name: Carlos Diaz
+      org: TSMC
+
+- start: "11:00"
+  end: "11:30"
+  type: talk
+  title:
+  speakers:
+    - name: Naehyuck Chang
+      org: Samsung
+
+- start: "11:30"
+  end: "12:00"
+  type: talk
+  title:
+  speakers:
+    - name: Steven Bentley
+      org: GlobalFoundries
+
+- start: "12:00"
+  end: "12:30"
+  type: talk
+  title:
+  speakers:
+    - name: Ravi Mahajan
+      org: Unconventional AI
+
+- start: "12:30"
+  end: "14:00"
+  type: break
+  title: Lunch
+
+- start: "14:00"
+  end: "15:00"
+  type: panel
+  title: Panel Discussion
+  speakers:
+    - name: Om Nalamasu
+      org: Applied Materials
+    - name: David Fried
+      org: Lam Research
+    - name: Pramod Khargonekar
+      org: UCI
+
+- start: "15:00"
+  end: "15:30"
+  type: talk
+  title: "Less Compute, Same Constraints: Packaging Physical AI for High-Volume Markets"
+  speakers:
+    - name: Kurt Busch
+      org: Syntient
+
+- start: "15:30"
+  end: "16:00"
+  type: talk
+  title:
+  speakers:
+    - name: Yervant Zorian
+      org: Synopsys
+
+- start: "16:00"
+  end: "16:30"
+  type: talk
+  title:
+  speakers:
+    - name: Dongping Zhang
+      org: Cerebras
+
+- start: "16:30"
+  end: "17:00"
+  type: talk
+  title:
+  speakers:
+    - name: Alexander Petr
+      org: Keysight
+
+- start: "17:00"
+  end: "18:30"
+  type: break
+  title: Poster Session and Cocktail Hour

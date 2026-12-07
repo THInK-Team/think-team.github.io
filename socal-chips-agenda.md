@@ -6,4 +6,4 @@ permalink: /events/socal-chips-symposium-2027/agenda/
 
 ## Agenda
 
-The symposium agenda will be available soon.
+{% include socal-chips-agenda.html %}

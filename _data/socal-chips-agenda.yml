@@ -21,7 +21,9 @@
   end: "09:00"
   type: opening
   title: Welcome
-  speakers: []
+  speakers: 
+    - name: Boris Vaisband
+      org: UCI
 
 - start: "09:00"
   end: "09:30"
@@ -29,6 +31,7 @@
   title: Dean's Address
   speakers:
     - name: Faryar Jabbari
+      org: UCI
 
 - start: "09:30"
   end: "10:15"

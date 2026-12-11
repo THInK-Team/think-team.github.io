@@ -1,17 +1,3 @@
-# SoCal CHIPS Symposium 2027 agenda (Wednesday, January 27, 2027).
-# Rendered by _includes/socal-chips-agenda.html on the symposium Agenda page.
-#
-# Fields:
-#   start, end  24-hour "HH:MM" times; shown on the page as 8:00 AM etc.
-#   type        break   – registration, meals, receptions (shaded row)
-#               opening – welcome and addresses (gold accent)
-#               talk    – invited talk (navy accent)
-#               panel   – panel discussion (blue accent)
-#               report  – program update (navy accent)
-#   title       Leave empty while a talk title is not yet known: the page
-#               shows "Title to be announced".
-#   speakers    List of { name, org }. Leave empty for "Speaker to be announced".
-
 - start: "08:00"
   end: "08:45"
   type: break
@@ -32,6 +18,7 @@
   speakers:
     - name: Julián Rimoli
       org: UCI
+      id: julian-rimoli
 
 - start: "09:30"
   end: "10:15"
@@ -98,7 +85,8 @@
   title: "Less Compute, Same Constraints: Packaging Physical AI for High-Volume Markets"
   speakers:
     - name: Kurt Busch
-      org: Syntient
+      org: Syntiant
+      id: kurt-busch
 
 - start: "15:30"
   end: "16:00"

@@ -1,0 +1,43 @@
+# Speaker profiles for the SoCal CHIPS Symposium 2027 Speakers page.
+#
+#   id      Must match the speaker's `id` in _data/socal-chips-agenda.yml.
+#           The agenda then links that speaker's name to this profile.
+#   photo   Portrait in assets/img/events/speakers/ (shown as 4:5, cropped from the top).
+#   role    One line per entry: job title, then organization.
+
+- id: julian-rimoli
+  name: Julián J. Rimoli
+  photo: /assets/img/events/speakers/julian-rimoli.jpg
+  role:
+    - Stacey Nicholas Dean of Engineering
+    - Samueli School of Engineering, University of California, Irvine
+  bio: >
+    Julián J. Rimoli is the Stacey Nicholas Dean of Engineering for the Samueli School of
+    Engineering at the University of California, Irvine, where he previously chaired the
+    Department of Mechanical and Aerospace Engineering. He directs the Computational Solid
+    Mechanics Lab, developing computational methods to understand and improve the performance
+    of materials and structures, and is a fellow of the American Society of Mechanical
+    Engineers. He is also an award-winning educator and the creator of Truss Me!, a simulation
+    app downloaded more than 1 million times in 150 countries. Born and raised in Argentina,
+    Rimoli earned his doctorate in aeronautics from the California Institute of Technology and
+    conducted postdoctoral research at the Massachusetts Institute of Technology. He joined
+    UC Irvine in 2022 from the Georgia Institute of Technology, where he held the Pratt &
+    Whitney Endowed Professorship.
+
+- id: kurt-busch
+  name: Kurt Busch
+  photo: /assets/img/events/speakers/kurt-busch.jpg
+  role:
+    - Co-founder and Chief Executive Officer
+    - Syntiant Corp.
+  bio: >
+    Kurt Busch is co-founder and chief executive officer of Syntiant Corp. He has extensive
+    experience in product development, having driven the successful launch of new products,
+    ranging from SaaS and semiconductors for telecom and broadcast video to consumer
+    electronics and data center systems. Prior to Syntiant, he was president, chief executive
+    officer and a member of the board of directors at Lantronix (NASDAQ: LTRX), a global
+    provider of secure data access and management solutions for Internet of Things (IoT) and
+    information technology (IT). Mr. Busch is a graduate of University of California at
+    Irvine, where he earned Bachelor of Science degrees in electrical engineering and
+    biological science. He holds a Master of Business Administration from Santa Clara
+    University.

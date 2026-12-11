@@ -1,0 +1,64 @@
+{%- comment -%}
+{%- endcomment -%}
+{%- assign agenda_day = "2027-01-27" -%}
+{%- assign profiles = site.data["socal-chips-speakers"] -%}
+{%- assign ordered_ids = "|" -%}
+{%- for item in site.data["socal-chips-agenda"] -%}
+  {%- for speaker in item.speakers -%}
+    {%- if speaker.id -%}
+      {%- assign id_key = "|" | append: speaker.id | append: "|" -%}
+      {%- assign profile = profiles | where: "id", speaker.id | first -%}
+      {%- if profile -%}
+        {%- unless ordered_ids contains id_key -%}
+          {%- assign ordered_ids = ordered_ids | append: speaker.id | append: "|" -%}
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for person in profiles -%}
+  {%- assign id_key = "|" | append: person.id | append: "|" -%}
+  {%- unless ordered_ids contains id_key -%}
+    {%- assign ordered_ids = ordered_ids | append: person.id | append: "|" -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- assign ordered_ids = ordered_ids | split: "|" -%}
+<div class="socal-speakers">
+{%- for person_id in ordered_ids %}
+  {%- if person_id == "" -%}{%- continue -%}{%- endif -%}
+  {%- assign person = profiles | where: "id", person_id | first -%}
+  {%- assign session_title = "" -%}
+  {%- assign session_time = "" -%}
+  {%- for item in site.data["socal-chips-agenda"] -%}
+    {%- if session_time != "" -%}{%- break -%}{%- endif -%}
+    {%- for speaker in item.speakers -%}
+      {%- if speaker.id == person.id -%}
+        {%- assign session_title = item.title | default: "Invited Talk" -%}
+        {%- assign session_stamp = agenda_day | append: " " | append: item.start -%}
+        {%- assign session_time = session_stamp | date: "%-I:%M %p" -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor %}
+  <article class="socal-speaker" id="{{ person.id }}">
+    <img class="socal-speaker-photo"
+         src="{{ person.photo | relative_url }}"
+         alt="Portrait of {{ person.name | escape }}"
+         loading="lazy">
+    <div class="socal-speaker-body">
+      <h3 class="socal-speaker-name">{{ person.name | escape }}</h3>
+      <p class="socal-speaker-role">
+        {%- for line in person.role -%}
+        {{ line | escape }}{% unless forloop.last %}<br>{% endunless %}
+        {%- endfor -%}
+      </p>
+      {%- if session_time != "" %}
+      <p class="socal-speaker-session">
+        <a href="{{ '/events/socal-chips-symposium-2027/agenda/' | relative_url }}">{{ session_title | escape }}</a>
+        <span>{{ session_time }}</span>
+      </p>
+      {%- endif %}
+      <p class="socal-speaker-bio">{{ person.bio | strip | escape }}</p>
+    </div>
+  </article>
+{%- endfor %}
+</div>

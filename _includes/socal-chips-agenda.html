@@ -1,5 +1,4 @@
 {%- comment -%}
-  SoCal CHIPS Symposium agenda. The sessions live in _data/socal-chips-agenda.yml.
 {%- endcomment -%}
 {%- assign agenda_day = "2027-01-27" -%}
 <ol class="socal-agenda">
@@ -20,7 +19,17 @@
         {%- if item.speakers and item.speakers.size > 0 %}
       <ul class="socal-agenda-speakers">
           {%- for speaker in item.speakers %}
-        <li><span class="socal-agenda-speaker">{{ speaker.name | escape }}</span>{% if speaker.org %}<span class="socal-agenda-org">{{ speaker.org | escape }}</span>{% endif %}</li>
+            {%- assign profile = nil -%}
+            {%- if speaker.id -%}
+              {%- assign profile = site.data["socal-chips-speakers"] | where: "id", speaker.id | first -%}
+            {%- endif %}
+        <li><span class="socal-agenda-speaker">
+          {%- if profile -%}
+          <a href="{{ '/events/socal-chips-symposium-2027/speakers/' | relative_url }}#{{ profile.id }}">{{ speaker.name | escape }}</a>
+          {%- else -%}
+          {{ speaker.name | escape }}
+          {%- endif -%}
+        </span>{% if speaker.org %}<span class="socal-agenda-org">{{ speaker.org | escape }}</span>{% endif %}</li>
           {%- endfor %}
       </ul>
         {%- else %}

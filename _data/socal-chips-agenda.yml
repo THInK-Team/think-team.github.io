@@ -31,10 +31,11 @@
 - start: "10:15"
   end: "10:45"
   type: talk
-  title:
+  title: System Integration Technologies
   speakers:
     - name: Carlos Diaz
       org: TSMC
+      id: carlos-diaz
 
 - start: "10:45"
   end: "11:15"
